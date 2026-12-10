@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 
+# Chosen for its specific, instantly visual trap: politeness makes leaving impossible.
 ENTRY = "Sorry, I got pulled into a stranger's family photo, and leaving felt rude."
 
 
